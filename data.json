@@ -1,0 +1,201 @@
+{
+  "summary": {
+    "min_suhu": 6.5,
+    "max_suhu": 58.6,
+    "avg_suhu": 35.07
+  },
+  "data": [
+    {
+      "id": 24,
+      "suhu": 17.1,
+      "humidity": 74,
+      "lux": 3116,
+      "standby": 1,
+      "timestamp": "2025-11-08T14:29:02.000Z"
+    },
+    {
+      "id": 23,
+      "suhu": 37.3,
+      "humidity": 47.5,
+      "lux": 502,
+      "standby": 1,
+      "timestamp": "2025-11-08T14:25:19.000Z"
+    },
+    {
+      "id": 22,
+      "suhu": 37.3,
+      "humidity": 47.5,
+      "lux": 502,
+      "standby": 1,
+      "timestamp": "2025-11-08T14:24:58.000Z"
+    },
+    {
+      "id": 21,
+      "suhu": 37.3,
+      "humidity": 63.5,
+      "lux": 2562,
+      "standby": 1,
+      "timestamp": "2025-11-08T14:24:37.000Z"
+    },
+    {
+      "id": 20,
+      "suhu": 58.6,
+      "humidity": 63.5,
+      "lux": 2562,
+      "standby": 1,
+      "timestamp": "2025-11-08T14:24:17.000Z"
+    },
+    {
+      "id": 19,
+      "suhu": 58.6,
+      "humidity": 63.5,
+      "lux": 2562,
+      "standby": 1,
+      "timestamp": "2025-11-08T14:23:58.000Z"
+    },
+    {
+      "id": 18,
+      "suhu": 58.6,
+      "humidity": 63.5,
+      "lux": 2562,
+      "standby": 1,
+      "timestamp": "2025-11-08T14:23:40.000Z"
+    },
+    {
+      "id": 17,
+      "suhu": 58.6,
+      "humidity": 63.5,
+      "lux": 2562,
+      "standby": 1,
+      "timestamp": "2025-11-08T13:28:12.000Z"
+    },
+    {
+      "id": 16,
+      "suhu": 29.9,
+      "humidity": 63.5,
+      "lux": 2562,
+      "standby": 1,
+      "timestamp": "2025-11-08T13:19:04.000Z"
+    },
+    {
+      "id": 15,
+      "suhu": 29.9,
+      "humidity": 63.5,
+      "lux": 255,
+      "standby": 1,
+      "timestamp": "2025-11-08T13:18:43.000Z"
+    },
+    {
+      "id": 14,
+      "suhu": 29.9,
+      "humidity": 42.5,
+      "lux": 255,
+      "standby": 1,
+      "timestamp": "2025-11-08T13:18:21.000Z"
+    },
+    {
+      "id": 13,
+      "suhu": 35.2,
+      "humidity": 52,
+      "lux": 255,
+      "standby": 1,
+      "timestamp": "2025-11-08T13:15:30.000Z"
+    },
+    {
+      "id": 12,
+      "suhu": 35.2,
+      "humidity": 52,
+      "lux": 255,
+      "standby": 1,
+      "timestamp": "2025-11-08T13:14:39.000Z"
+    },
+    {
+      "id": 11,
+      "suhu": 35.2,
+      "humidity": 52,
+      "lux": 818,
+      "standby": 1,
+      "timestamp": "2025-11-08T13:13:53.000Z"
+    },
+    {
+      "id": 10,
+      "suhu": 37.3,
+      "humidity": 63.5,
+      "lux": 4039,
+      "standby": 1,
+      "timestamp": "2025-11-08T13:13:31.000Z"
+    },
+    {
+      "id": 9,
+      "suhu": 31,
+      "humidity": 63.5,
+      "lux": 4039,
+      "standby": 1,
+      "timestamp": "2025-11-08T12:58:19.000Z"
+    },
+    {
+      "id": 8,
+      "suhu": 31,
+      "humidity": 42.5,
+      "lux": 4039,
+      "standby": 1,
+      "timestamp": "2025-11-08T12:58:08.000Z"
+    },
+    {
+      "id": 7,
+      "suhu": 6.5,
+      "humidity": 42.5,
+      "lux": 4039,
+      "standby": 1,
+      "timestamp": "2025-11-08T12:56:52.000Z"
+    },
+    {
+      "id": 6,
+      "suhu": 6.5,
+      "humidity": 87.5,
+      "lux": 4039,
+      "standby": 1,
+      "timestamp": "2025-11-08T12:56:38.000Z"
+    },
+    {
+      "id": 5,
+      "suhu": 37.3,
+      "humidity": 87.5,
+      "lux": 4039,
+      "standby": 1,
+      "timestamp": "2025-11-08T12:55:10.000Z"
+    },
+    {
+      "id": 4,
+      "suhu": 37.3,
+      "humidity": 56.5,
+      "lux": 101,
+      "standby": 1,
+      "timestamp": "2025-11-08T12:52:58.000Z"
+    },
+    {
+      "id": 3,
+      "suhu": 42.6,
+      "humidity": 61.5,
+      "lux": 101,
+      "standby": 1,
+      "timestamp": "2025-11-08T12:46:46.000Z"
+    },
+    {
+      "id": 2,
+      "suhu": 26.7,
+      "humidity": 61.5,
+      "lux": 101,
+      "standby": 1,
+      "timestamp": "2025-11-08T12:46:32.000Z"
+    },
+    {
+      "id": 1,
+      "suhu": 26.7,
+      "humidity": 61.5,
+      "lux": 435,
+      "standby": 1,
+      "timestamp": "2025-11-08T12:37:23.000Z"
+    }
+  ]
+}
